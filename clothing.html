@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>clothes-ad</title>
+        <style>
+            .image{
+                width:100%;
+            }
+            .container{
+                width:300px;
+                height:250px;
+                display:inline-block;
+                z-index: 1;
+                
+                
+            }
+            .text{
+                color:white;
+                background-color: black;
+                position:absolute;
+                top: 14px;
+                left:264px;
+                font-family: Arial, Helvetica, sans-serif;
+                font-weight: 500;
+                padding: 5px;
+                font-size: x-small;
+                z-index: 3;
+            }
+            .add{
+                position: absolute;
+                top:140px;
+                left:115px;
+                
+                z-index: 2;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <img  class="image"src="thumbnail-1.webp">
+                <div class="add">
+                    <button class="button">Add to Cart</button>
+                </div>
+            </div>
+            <div class="text">20% off</div>
+            
+        </div>
+    </body>
+</html>

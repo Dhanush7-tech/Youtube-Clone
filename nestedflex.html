@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>nested flex</title>
+        <style>
+            .first{
+              background-color: lightpink;
+              display:flex;
+              align-items: center;
+              justify-content: space-between;
+              width:100px;
+            }
+            .second{
+                background-color: lightblue;
+                width:200px;
+                display:flex;
+
+            }
+            
+            .text1{
+                background-color: black;
+                color: azure;
+                margin-left: 30px;
+            }
+            .whole{
+                display:flex;
+                flex-direction: row;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="whole">
+            <div class="first">
+              <p class="text1">item1</p>
+            </div>
+            <div class="second">
+
+            </div>
+        </div>
+        <div style="margin-top: 20px;" class="whole">
+            <div class="first">
+              
+            </div>
+            <div class="second" style="display:flex;">
+                <div style="display:flex;">
+                    <p  style="margin-top: 0px;align-items: stretch;"class="row1">row1</p>
+                </div>
+                <div style="display:flex;align-items: center;justify-content: space-between">
+                <p style="background-color: black;color: aliceblue;"class="row2">row2</p>
+                <p class="row2">row2</p>
+                </div>
+
+            </div>
+
+
+            </div>
+        </div>
+    </body>
+</html>
